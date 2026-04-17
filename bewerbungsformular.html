@@ -1,305 +1,303 @@
 <!DOCTYPE html>
 <html lang="de">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Bewerbungsformular | Firma Grolig</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="hero hero--compact">
-      <div class="hero__inner">
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header class="hero hero--compact">
+    <div class="hero__inner">
         <p class="eyebrow">Online-Bewerbung</p>
         <h1>Bewirb dich direkt bei Firma Grolig</h1>
         <p class="hero__lead">
-          Fülle das Formular vollständig aus und sende deine Unterlagen direkt
-          online ab.
+            Fülle das Formular vollständig aus und sende deine Unterlagen direkt
+            online ab.
         </p>
         <a class="back-link" href="index.html">Zurück zu den Stellenangeboten</a>
-      </div>
-    </header>
+    </div>
+</header>
 
-    <main class="page-shell page-shell--form">
-      <section class="form-panel" id="c" aria-labelledby="bewerbungsformular">
+<main class="page-shell page-shell--form">
+    <section class="form-panel" id="c" aria-labelledby="bewerbungsformular">
         <div class="section-heading">
-          <p class="section-kicker">Bewerbungsformular</p>
-          <h2 id="bewerbungsformular">Deine Bewerbung</h2>
+            <p class="section-kicker">Bewerbungsformular</p>
+            <h2 id="bewerbungsformular">Deine Bewerbung</h2>
         </div>
 
         <form
-          class="application-form"
-          action="https://webhook.site/0b51c664-94d5-4dfa-8f19-3082c411de7a"
-          method="POST"
-          enctype="multipart/form-data"
+                class="application-form"
+                action="https://webhook.site/0b51c664-94d5-4dfa-8f19-3082c411de7a"
+                method="POST"
+                enctype="multipart/form-data"
         >
-          <fieldset class="radio-group">
-            <legend>Anrede *</legend>
-            <label class="radio-option" for="anrede_1">
-              <input
-                id="anrede_1"
-                type="radio"
-                name="salutation"
-                value="Frau"
-                required
-              />
-              Frau
-            </label>
-            <label class="radio-option" for="anrede_2">
-              <input
-                id="anrede_2"
-                type="radio"
-                name="salutation"
-                value="Herr"
-                required
-              />
-              Herr
-            </label>
-            <label class="radio-option" for="anrede_3">
-              <input
-                id="anrede_3"
-                type="radio"
-                name="salutation"
-                value="Divers"
-                required
-              />
-              Divers
-            </label>
-          </fieldset>
+            <fieldset class="radio-group">
+                <legend>Anrede *</legend>
+                <label class="radio-option" for="anrede_1">
+                    <input
+                            id="anrede_1"
+                            type="radio"
+                            name="salutation"
+                            value="Frau"
 
-          <div class="form-grid">
-            <label>
-              Vorname *
-              <input id="vorname" name="firstName" type="text" required />
-            </label>
-            <label>
-              Nachname *
-              <input id="nachname" name="lastName" type="text" required />
-            </label>
-            <label>
-              Email *
-              <input id="email" name="email" type="email" required />
-            </label>
-            <label>
-              Telefon *
-              <input id="telefon" name="phone" type="tel" required />
-            </label>
-            <label class="form-grid__full">
-              Straße *
-              <input
-                id="strasse"
-                name="streetAddress"
-                type="text"
-                required
-              />
-            </label>
-            <label>
-              Postleitzahl *
-              <input
-                id="plz"
-                name="postalCode"
-                type="text"
-                inputmode="numeric"
-                required
-              />
-            </label>
-            <label>
-              Ort *
-              <input id="ort" name="city" type="text" required />
-            </label>
-            <label>
-              Geburtsdatum
-              <input id="birthday" name="birthDate" type="date" />
-            </label>
-            <label>
-              Nationalität
-              <input id="nationality" name="nationality" type="text" />
-            </label>
-            <label>
-              Schulabschluss *
-              <select id="diploma" name="educationLevel" required>
-                <option value="">Bitte auswählen</option>
-                <option value="Hauptschule">Hauptschule</option>
-                <option value="Realschule">Realschule</option>
-                <option value="Fachhochschulreife">Fachhochschulreife</option>
-                <option value="Abitur">Abitur</option>
-                <option value="Berufsausbildung">Berufsausbildung</option>
-                <option value="Studium">Studium</option>
-                <option value="Sonstiges">Sonstiges</option>
-              </select>
-            </label>
-            <label>
-              Berufsausbildung *
-              <input
-                id="apprenticeship"
-                name="apprenticeship"
-                type="text"
-                required
-              />
-            </label>
-            <label class="form-grid__full">
-              Bewerbung für Stelle/Position *
-              <input id="job" name="job" type="text" required />
-            </label>
-            <label>
-              Frühestmögliches Eintrittsdatum *
-              <input
-                id="job-start"
-                name="earliestStartDate"
-                type="date"
-              />
-            </label>
-            <label>
-              Gehaltsvorstellung brutto
-              <input id="salary" name="desiredSalary" type="text" />
-            </label>
-          </div>
+                    />
+                    Frau
+                </label>
+                <label class="radio-option" for="anrede_2">
+                    <input
+                            id="anrede_2"
+                            type="radio"
+                            name="salutation"
+                            value="Herr"
 
-          <fieldset class="checkbox-group">
-            <legend>Führerscheine</legend>
-            <div class="checkbox-grid">
-              <label for="license_A">
-                <input
-                  id="license_A"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="A"
-                />
-                A
-              </label>
-              <label for="license_B">
-                <input
-                  id="license_B"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="B"
-                />
-                B
-              </label>
-              <label for="license_BE">
-                <input
-                  id="license_BE"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="BE"
-                />
-                BE
-              </label>
-              <label for="license_C">
-                <input
-                  id="license_C"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="C"
-                />
-                C
-              </label>
-              <label for="license_C1">
-                <input
-                  id="license_C1"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="C1"
-                />
-                C1
-              </label>
-              <label for="license_CE">
-                <input
-                  id="license_CE"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="CE"
-                />
-                CE
-              </label>
-              <label for="license_C1E">
-                <input
-                  id="license_C1E"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="C1E"
-                />
-                C1E
-              </label>
-              <label for="license_D">
-                <input
-                  id="license_D"
-                  name="driverLicenses[]"
-                  type="checkbox"
-                  value="D"
-                />
-                D
-              </label>
+                    />
+                    Herr
+                </label>
+                <label class="radio-option" for="anrede_3">
+                    <input
+                            id="anrede_3"
+                            type="radio"
+                            name="salutation"
+                            value="Divers"
+
+                    />
+                    Divers
+                </label>
+            </fieldset>
+
+            <div class="form-grid">
+                <label>
+                    Vorname *
+                    <input id="vorname" name="firstName" type="text"/>
+                </label>
+                <label>
+                    Nachname *
+                    <input id="nachname" name="lastName" type="text"/>
+                </label>
+                <label>
+                    Email *
+                    <input id="email" name="email" type="email"/>
+                </label>
+                <label>
+                    Telefon *
+                    <input id="telefon" name="phone" type="tel"/>
+                </label>
+                <label class="form-grid__full">
+                    Straße *
+                    <input
+                            id="strasse"
+                            name="streetAddress"
+                            type="text"
+
+                    />
+                </label>
+                <label>
+                    Postleitzahl *
+                    <input
+                            id="plz"
+                            name="postalCode"
+                            type="text"
+                            inputmode="numeric"
+
+                    />
+                </label>
+                <label>
+                    Ort *
+                    <input id="ort" name="city" type="text"/>
+                </label>
+                <label>
+                    Geburtsdatum
+                    <input id="birthday" name="birthDate" type="date"/>
+                </label>
+                <label>
+                    Nationalität
+                    <input id="nationality" name="nationality" type="text"/>
+                </label>
+                <label>
+                    Schulabschluss *
+                    <select id="diploma" name="educationLevel">
+                        <option value="">Bitte auswählen</option>
+                        <option value="Hauptschule">Hauptschule</option>
+                        <option value="Realschule">Realschule</option>
+                        <option value="Fachhochschulreife">Fachhochschulreife</option>
+                        <option value="Abitur">Abitur</option>
+                        <option value="Berufsausbildung">Berufsausbildung</option>
+                        <option value="Studium">Studium</option>
+                        <option value="Sonstiges">Sonstiges</option>
+                    </select>
+                </label>
+                <label>
+                    Berufsausbildung *
+                    <input
+                            id="apprenticeship"
+                            name="apprenticeship"
+                            type="text"
+                    />
+                </label>
+                <label class="form-grid__full">
+                    Bewerbung für Stelle/Position *
+                    <input id="job" name="job" type="text"/>
+                </label>
+                <label>
+                    Frühestmögliches Eintrittsdatum *
+                    <input
+                            id="job-start"
+                            name="earliestStartDate"
+                            type="date"
+                    />
+                </label>
+                <label>
+                    Gehaltsvorstellung brutto
+                    <input id="salary" name="desiredSalary" type="text"/>
+                </label>
             </div>
-          </fieldset>
 
-          <div class="form-grid">
-            <label class="form-grid__full">
-              Sonstiges
-              <textarea
-                id="nachricht"
-                name="additionalMessage"
-                rows="6"
-              ></textarea>
-            </label>
-            <label class="form-grid__full">
-              Lebenslauf *
-              <input
-                id="job-upload"
-                name="resumeFile"
-                type="file"
-                accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
-                required
-              />
-            </label>
-            <label>
-              Zusätzliches Dokument 1
-              <input
-                id="job-upload2"
-                name="additionalDocument1"
-                type="file"
-                accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
-              />
-            </label>
-            <label>
-              Zusätzliches Dokument 2
-              <input
-                id="job-upload3"
-                name="additionalDocument2"
-                type="file"
-                accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
-              />
-            </label>
-          </div>
+            <fieldset class="checkbox-group">
+                <legend>Führerscheine</legend>
+                <div class="checkbox-grid">
+                    <label for="license_A">
+                        <input
+                                id="license_A"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="A"
+                        />
+                        A
+                    </label>
+                    <label for="license_B">
+                        <input
+                                id="license_B"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="B"
+                        />
+                        B
+                    </label>
+                    <label for="license_BE">
+                        <input
+                                id="license_BE"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="BE"
+                        />
+                        BE
+                    </label>
+                    <label for="license_C">
+                        <input
+                                id="license_C"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="C"
+                        />
+                        C
+                    </label>
+                    <label for="license_C1">
+                        <input
+                                id="license_C1"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="C1"
+                        />
+                        C1
+                    </label>
+                    <label for="license_CE">
+                        <input
+                                id="license_CE"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="CE"
+                        />
+                        CE
+                    </label>
+                    <label for="license_C1E">
+                        <input
+                                id="license_C1E"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="C1E"
+                        />
+                        C1E
+                    </label>
+                    <label for="license_D">
+                        <input
+                                id="license_D"
+                                name="driverLicenses[]"
+                                type="checkbox"
+                                value="D"
+                        />
+                        D
+                    </label>
+                </div>
+            </fieldset>
 
-          <div class="form-actions">
-            <button type="submit" name="kontaktform_send" class="button">
-              Bewerbung absenden
-            </button>
-          </div>
+            <div class="form-grid">
+                <label class="form-grid__full">
+                    Sonstiges
+                    <textarea
+                            id="nachricht"
+                            name="additionalMessage"
+                            rows="6"
+                    ></textarea>
+                </label>
+                <label class="form-grid__full">
+                    Lebenslauf *
+                    <input
+                            id="job-upload"
+                            name="resumeFile"
+                            type="file"
+                            accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
+                    />
+                </label>
+                <label>
+                    Zusätzliches Dokument 1
+                    <input
+                            id="job-upload2"
+                            name="additionalDocument1"
+                            type="file"
+                            accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
+                    />
+                </label>
+                <label>
+                    Zusätzliches Dokument 2
+                    <input
+                            id="job-upload3"
+                            name="additionalDocument2"
+                            type="file"
+                            accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
+                    />
+                </label>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" name="kontaktform_send" class="button">
+                    Bewerbung absenden
+                </button>
+            </div>
         </form>
-      </section>
-    </main>
+    </section>
+</main>
 
-    <script>
-      (function () {
+<script>
+    (function () {
         var allowedJobs = [
-          "Ersatzteilemitarbeiter m/w/d",
-          "Land- und Baumaschinenmechatroniker oder KFZ-Mechatroniker (m/w/d)",
-          "Werkstattleitung Land- und Baumaschinenmechatroniker (m/w)",
-          "Ausbildung Kaufmann/-frau für Büromanagement 2026",
+            "Ersatzteilemitarbeiter m/w/d",
+            "Land- und Baumaschinenmechatroniker oder KFZ-Mechatroniker (m/w/d)",
+            "Werkstattleitung Land- und Baumaschinenmechatroniker (m/w)",
+            "Ausbildung Kaufmann/-frau für Büromanagement 2026",
         ];
         var fallbackJob =
-          "Land- und Baumaschinenmechatroniker oder KFZ-Mechatroniker (m/w/d)";
+            "Land- und Baumaschinenmechatroniker oder KFZ-Mechatroniker (m/w/d)";
         var params = new URLSearchParams(window.location.search);
         var requestedJob = params.get("job");
         var jobField = document.getElementById("job");
 
         if (!jobField) {
-          return;
+            return;
         }
 
         jobField.value = allowedJobs.indexOf(requestedJob) >= 0 ? requestedJob : fallbackJob;
-      })();
-    </script>
-  </body>
+    })();
+</script>
+</body>
 </html>
